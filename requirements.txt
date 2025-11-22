@@ -1,0 +1,3 @@
+mlx-vlm
+pdf2image
+pillow
